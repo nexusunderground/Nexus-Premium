@@ -1,6 +1,6 @@
 {
  "version": 2,
- "note": "All Roblox-owned (catalog bundles + emotes, checked 2026-12-02). Roblox plays other users' animations only in their own games.",
+ "note": "Top-level packs and emotes: all Roblox-owned (catalog bundles + emotes, checked 2026-12-02). Roblox plays other users' animations only in their own games, so each entry under games (keyed by universe id) is that game's own and is offered only while in it (scanned 2026-12-03).",
  "packs": [
   {
    "label": "Astronaut",
@@ -2173,6 +2173,1768 @@
     {
      "label": "Warden Sword Stance",
      "id": 9897433386
+    }
+   ]
+  },
+  "1686885941": {
+   "name": "Brookhaven RP",
+   "packs": [],
+   "emote_ids": [
+    {
+     "label": "Read Blueprint",
+     "id": 122549292610696
+    },
+    {
+     "label": "Dig",
+     "id": 133284451256018
+    },
+    {
+     "label": "Shovel",
+     "id": 134095691323245
+    },
+    {
+     "label": "Laptop",
+     "id": 109606749034837
+    },
+    {
+     "label": "Drink",
+     "id": 112755000852340
+    },
+    {
+     "label": "Eat",
+     "id": 82673777582277
+    },
+    {
+     "label": "Hold Baby",
+     "id": 99782630959658
+    },
+    {
+     "label": "Rock Baby",
+     "id": 79289336056335
+    },
+    {
+     "label": "Hold Pistol",
+     "id": 82665102431636
+    },
+    {
+     "label": "Hold Sniper",
+     "id": 93571833557656
+    },
+    {
+     "label": "Hold Flowers",
+     "id": 78312676190560
+    },
+    {
+     "label": "Give Flowers",
+     "id": 101723938638586
+    },
+    {
+     "label": "Tablet",
+     "id": 82177641727518
+    },
+    {
+     "label": "Phone",
+     "id": 79850055115452
+    },
+    {
+     "label": "Piggyback",
+     "id": 93204914244703
+    },
+    {
+     "label": "Shoulder Ride",
+     "id": 122924487176871
+    },
+    {
+     "label": "Drums",
+     "id": 87286405563912
+    },
+    {
+     "label": "Piano",
+     "id": 99386778850613
+    },
+    {
+     "label": "Eat Nuggets",
+     "id": 103288792607485
+    },
+    {
+     "label": "Count Money",
+     "id": 117086980274538
+    },
+    {
+     "label": "Throw Money",
+     "id": 128447540286648
+    },
+    {
+     "label": "Sit",
+     "id": 98983598181881
+    },
+    {
+     "label": "Movie Sit",
+     "id": 76326272998892
+    },
+    {
+     "label": "Motorcycle",
+     "id": 124308264549222
+    }
+   ]
+  },
+  "3808081382": {
+   "name": "The Strongest Battlegrounds",
+   "packs": [
+    {
+     "label": "Battlegrounds",
+     "slots": {
+      "idle1": 14516273501,
+      "idle2": 14516273501,
+      "walk": 7807831448,
+      "run": 7807831448
+     }
+    }
+   ],
+   "emote_ids": [
+    {
+     "label": "Brochacho",
+     "id": 71981732471365
+    },
+    {
+     "label": "Crack",
+     "id": 80660974960754
+    },
+    {
+     "label": "OMG",
+     "id": 139066071680962
+    },
+    {
+     "label": "Pose",
+     "id": 76527686267399
+    },
+    {
+     "label": "Flexworks",
+     "id": 77727115892579
+    },
+    {
+     "label": "Flexworks II",
+     "id": 115691765466559
+    }
+   ]
+  },
+  "7326934954": {
+   "name": "99 Nights in the Forest",
+   "packs": [],
+   "emote_ids": [
+    {
+     "label": "Alien Scientist idle",
+     "id": 105715369144497
+    },
+    {
+     "label": "Assassin idle",
+     "id": 110514567158599
+    },
+    {
+     "label": "Base Defender idle",
+     "id": 120098063366427
+    },
+    {
+     "label": "Flute",
+     "id": 134107071882671
+    },
+    {
+     "label": "Brute idle",
+     "id": 110509571582978
+    },
+    {
+     "label": "Engineer idle",
+     "id": 120164340368851
+    },
+    {
+     "label": "Feaster idle",
+     "id": 96523675459336
+    },
+    {
+     "label": "Gunslinger idle",
+     "id": 115661016935693
+    },
+    {
+     "label": "Nightcrawler idle",
+     "id": 89200338516784
+    },
+    {
+     "label": "Snowman idle",
+     "id": 98301526110534
+    },
+    {
+     "label": "Halloween Dance",
+     "id": 79078278824750
+    }
+   ]
+  },
+  "5750914919": {
+   "name": "Fisch",
+   "packs": [],
+   "emote_ids": [
+    {
+     "label": "Automaticamente",
+     "id": 86737100602412
+    },
+    {
+     "label": "AVGN",
+     "id": 90939432346142
+    },
+    {
+     "label": "Ballin",
+     "id": 85787732428277
+    },
+    {
+     "label": "Banana",
+     "id": 76754567760649
+    },
+    {
+     "label": "Bang",
+     "id": 132772153529897
+    },
+    {
+     "label": "Beachy",
+     "id": 80569478797800
+    },
+    {
+     "label": "Billy",
+     "id": 127188235388542
+    },
+    {
+     "label": "Bird Brain",
+     "id": 72626037136471
+    },
+    {
+     "label": "Bop",
+     "id": 138153869736550
+    },
+    {
+     "label": "Bow",
+     "id": 77136540818902
+    },
+    {
+     "label": "Bow 2",
+     "id": 136123012937616
+    },
+    {
+     "label": "Candy",
+     "id": 85959896173459
+    },
+    {
+     "label": "Caramell",
+     "id": 120337177198420
+    },
+    {
+     "label": "Cheer",
+     "id": 136997311824892
+    },
+    {
+     "label": "Chilly",
+     "id": 92508305804124
+    },
+    {
+     "label": "Clap",
+     "id": 85587231799335
+    },
+    {
+     "label": "Cold Hands",
+     "id": 89178947555520
+    },
+    {
+     "label": "Company",
+     "id": 123039513309994
+    },
+    {
+     "label": "Conga",
+     "id": 134311798486107
+    },
+    {
+     "label": "Crossed",
+     "id": 132011485962339
+    },
+    {
+     "label": "Crown",
+     "id": 132123676566987
+    },
+    {
+     "label": "Cyber",
+     "id": 138123407899103
+    },
+    {
+     "label": "Dance",
+     "id": 137827061533368
+    },
+    {
+     "label": "Dance 1",
+     "id": 124695366213742
+    },
+    {
+     "label": "Dance 2",
+     "id": 86182982494274
+    },
+    {
+     "label": "Dance 3",
+     "id": 112390214535269
+    },
+    {
+     "label": "Die Lit",
+     "id": 101782699270769
+    },
+    {
+     "label": "Distract",
+     "id": 73865922012318
+    },
+    {
+     "label": "Doodle",
+     "id": 115997532065161
+    },
+    {
+     "label": "Dumb",
+     "id": 131068370272769
+    },
+    {
+     "label": "Exum",
+     "id": 123542333430847
+    },
+    {
+     "label": "Facepalm",
+     "id": 85702953246902
+    },
+    {
+     "label": "Fan",
+     "id": 78336474932772
+    },
+    {
+     "label": "Farming",
+     "id": 70618001629785
+    },
+    {
+     "label": "Flex",
+     "id": 102480383290790
+    },
+    {
+     "label": "Float",
+     "id": 102023755474629
+    },
+    {
+     "label": "Floss",
+     "id": 101539207807339
+    },
+    {
+     "label": "Footwork",
+     "id": 112580401152517
+    },
+    {
+     "label": "Fresh",
+     "id": 111273471056334
+    },
+    {
+     "label": "Gambler",
+     "id": 81312689882073
+    },
+    {
+     "label": "Gobble",
+     "id": 139562106607689
+    },
+    {
+     "label": "Griddy",
+     "id": 86079433048643
+    },
+    {
+     "label": "Grind",
+     "id": 83967730674015
+    },
+    {
+     "label": "Handstand",
+     "id": 126278168684447
+    },
+    {
+     "label": "Hooray",
+     "id": 71194027153551
+    },
+    {
+     "label": "Hula",
+     "id": 92645078060794
+    },
+    {
+     "label": "Ice Troll",
+     "id": 112202427444166
+    },
+    {
+     "label": "Iris",
+     "id": 92694557538723
+    },
+    {
+     "label": "Jackpot",
+     "id": 122601370267197
+    },
+    {
+     "label": "Jamal",
+     "id": 77968432198031
+    },
+    {
+     "label": "Jig",
+     "id": 131420694706053
+    },
+    {
+     "label": "Jig 2",
+     "id": 116021513580402
+    },
+    {
+     "label": "Jiggy",
+     "id": 87381878599944
+    },
+    {
+     "label": "Jolly Laugh",
+     "id": 129880348157993
+    },
+    {
+     "label": "Jubi",
+     "id": 85800422144484
+    },
+    {
+     "label": "Jumping Jacks",
+     "id": 109141519221399
+    },
+    {
+     "label": "Jumpstyle",
+     "id": 78425390035285
+    },
+    {
+     "label": "Konton",
+     "id": 117007931765369
+    },
+    {
+     "label": "Laugh",
+     "id": 95408665693136
+    },
+    {
+     "label": "Lean",
+     "id": 118302155707664
+    },
+    {
+     "label": "Left Right",
+     "id": 71004127423259
+    },
+    {
+     "label": "Line",
+     "id": 133525780735995
+    },
+    {
+     "label": "Love",
+     "id": 140623277718477
+    },
+    {
+     "label": "Low Cortisol",
+     "id": 87628228115006
+    },
+    {
+     "label": "Mesmerizer",
+     "id": 111347866356298
+    },
+    {
+     "label": "Metro Man",
+     "id": 99321240466623
+    },
+    {
+     "label": "Mistletoe",
+     "id": 122674486688132
+    },
+    {
+     "label": "Monkey",
+     "id": 121800725787928
+    },
+    {
+     "label": "Mystery",
+     "id": 108478863430367
+    },
+    {
+     "label": "No",
+     "id": 116728686145550
+    },
+    {
+     "label": "Passinho",
+     "id": 115779660676357
+    },
+    {
+     "label": "Point",
+     "id": 104210958527018
+    },
+    {
+     "label": "Popular",
+     "id": 92052872267727
+    },
+    {
+     "label": "Pray",
+     "id": 9401525846
+    },
+    {
+     "label": "Push-ups",
+     "id": 130033763029415
+    },
+    {
+     "label": "Rain",
+     "id": 70385375153290
+    },
+    {
+     "label": "Rainbow Nap",
+     "id": 117063182120952
+    },
+    {
+     "label": "Rat",
+     "id": 115641078600586
+    },
+    {
+     "label": "Reanimated",
+     "id": 87047216553373
+    },
+    {
+     "label": "Santa",
+     "id": 81761803398356
+    },
+    {
+     "label": "Scuba",
+     "id": 73575420060710
+    },
+    {
+     "label": "Shake",
+     "id": 106756653804344
+    },
+    {
+     "label": "Shoulder Roll",
+     "id": 100329212611996
+    },
+    {
+     "label": "Shrug",
+     "id": 123371265132168
+    },
+    {
+     "label": "Shuba",
+     "id": 133669583725211
+    },
+    {
+     "label": "Shuffle",
+     "id": 128955867691144
+    },
+    {
+     "label": "Shuffle 2",
+     "id": 80188256307212
+    },
+    {
+     "label": "Sit",
+     "id": 114450742401459
+    },
+    {
+     "label": "Sit 1",
+     "id": 82628762095083
+    },
+    {
+     "label": "Sit 2",
+     "id": 121989057941956
+    },
+    {
+     "label": "Sit 3",
+     "id": 88935867703343
+    },
+    {
+     "label": "Sit 4",
+     "id": 126950568482043
+    },
+    {
+     "label": "Sledding",
+     "id": 123269306706207
+    },
+    {
+     "label": "Sleep",
+     "id": 99541623589136
+    },
+    {
+     "label": "Smug",
+     "id": 131747388828079
+    },
+    {
+     "label": "Snow",
+     "id": 97794897649510
+    },
+    {
+     "label": "Snow Angel",
+     "id": 80671610049132
+    },
+    {
+     "label": "Snowball Juggle",
+     "id": 130903916267309
+    },
+    {
+     "label": "Spendy",
+     "id": 126637805579619
+    },
+    {
+     "label": "Sponge Dance",
+     "id": 139481475852622
+    },
+    {
+     "label": "Springtrap",
+     "id": 110711837281376
+    },
+    {
+     "label": "Squabble",
+     "id": 86531174481915
+    },
+    {
+     "label": "Stocking Surprise",
+     "id": 100045973897869
+    },
+    {
+     "label": "Super",
+     "id": 134762036495525
+    },
+    {
+     "label": "TAOK",
+     "id": 137873612719459
+    },
+    {
+     "label": "To Go",
+     "id": 92938728043081
+    },
+    {
+     "label": "Usagi",
+     "id": 107453034711733
+    },
+    {
+     "label": "Vegetable",
+     "id": 82841848812851
+    },
+    {
+     "label": "Wait",
+     "id": 131629348111469
+    },
+    {
+     "label": "Wave",
+     "id": 104449382959072
+    },
+    {
+     "label": "We Love Fisch",
+     "id": 110331521286101
+    },
+    {
+     "label": "What You Want",
+     "id": 83129445809466
+    },
+    {
+     "label": "Wrong",
+     "id": 109080028601904
+    },
+    {
+     "label": "Xavier",
+     "id": 116072340132776
+    },
+    {
+     "label": "Yes",
+     "id": 88779963492106
+    }
+   ]
+  },
+  "3647333358": {
+   "name": "Evade",
+   "packs": [],
+   "emote_ids": [
+    {
+     "label": "Addendum",
+     "id": 14952279427
+    },
+    {
+     "label": "Aerobics",
+     "id": 14753788743
+    },
+    {
+     "label": "Angelic Wings",
+     "id": 105049053590847
+    },
+    {
+     "label": "A Pose",
+     "id": 118291676545676
+    },
+    {
+     "label": "April Shower",
+     "id": 83883399345488
+    },
+    {
+     "label": "Aquatic Daydreamer",
+     "id": 97752310128810
+    },
+    {
+     "label": "Astral Manta Ray",
+     "id": 85691708889216
+    },
+    {
+     "label": "Astro Slide",
+     "id": 83240981062912
+    },
+    {
+     "label": "Avarice Lounge",
+     "id": 108705703972490
+    },
+    {
+     "label": "Banana Dance",
+     "id": 116365429859184
+    },
+    {
+     "label": "Banger",
+     "id": 96576420842357
+    },
+    {
+     "label": "Beach Chair Lounge",
+     "id": 103955438917850
+    },
+    {
+     "label": "Beg",
+     "id": 14364419776
+    },
+    {
+     "label": "Bhop",
+     "id": 106095382062830
+    },
+    {
+     "label": "Bobo in the Box",
+     "id": 75116802091638
+    },
+    {
+     "label": "Boneless",
+     "id": 14159896606
+    },
+    {
+     "label": "Boogie Down",
+     "id": 17799528659
+    },
+    {
+     "label": "Breakdown",
+     "id": 14159602340
+    },
+    {
+     "label": "Bring It Around",
+     "id": 14159897548
+    },
+    {
+     "label": "Broom",
+     "id": 14159770507
+    },
+    {
+     "label": "Bumblebee",
+     "id": 136229873265904
+    },
+    {
+     "label": "Bumper Kart",
+     "id": 14159760275
+    },
+    {
+     "label": "Caffeinated",
+     "id": 107468405591626
+    },
+    {
+     "label": "California",
+     "id": 14174150429
+    },
+    {
+     "label": "Campfire Doze",
+     "id": 14159767437
+    },
+    {
+     "label": "Caramelldansen",
+     "id": 14159603996
+    },
+    {
+     "label": "Carlton",
+     "id": 14159605007
+    },
+    {
+     "label": "Casual Surfing",
+     "id": 79353298586829
+    },
+    {
+     "label": "Cat Dance",
+     "id": 111154411730780
+    },
+    {
+     "label": "Catdown",
+     "id": 14159764555
+    },
+    {
+     "label": "Catjam",
+     "id": 90699492724173
+    },
+    {
+     "label": "Cat Party",
+     "id": 138090535126637
+    },
+    {
+     "label": "Christmas Boogie",
+     "id": 14901670762
+    },
+    {
+     "label": "Clap",
+     "id": 14753768541
+    },
+    {
+     "label": "Classic Jeep",
+     "id": 94175656169204
+    },
+    {
+     "label": "Classic Stride",
+     "id": 127049822546593
+    },
+    {
+     "label": "Club Dance",
+     "id": 14159608406
+    },
+    {
+     "label": "Coccoon Rebirth",
+     "id": 99967871520114
+    },
+    {
+     "label": "Company Man",
+     "id": 16115869017
+    },
+    {
+     "label": "Conga",
+     "id": 14174147384
+    },
+    {
+     "label": "Cozy Chair",
+     "id": 130056460081519
+    },
+    {
+     "label": "Crabby",
+     "id": 14159609552
+    },
+    {
+     "label": "Crab Rave",
+     "id": 109293884105253
+    },
+    {
+     "label": "Crouch Dance",
+     "id": 14159610530
+    },
+    {
+     "label": "Cuddle Bear Sit",
+     "id": 92724702329957
+    },
+    {
+     "label": "Cuerdas Del Alma",
+     "id": 93860972326918
+    },
+    {
+     "label": "Cyber Broom",
+     "id": 15221584982
+    },
+    {
+     "label": "Dead Bone Stride",
+     "id": 15221594617
+    },
+    {
+     "label": "Distraction",
+     "id": 14159612117
+    },
+    {
+     "label": "Dog Party",
+     "id": 100918546282184
+    },
+    {
+     "label": "Dreamy Cloud",
+     "id": 84225358822900
+    },
+    {
+     "label": "Ducky March",
+     "id": 107304440695743
+    },
+    {
+     "label": "Dynasty Drumming",
+     "id": 95892955014488
+    },
+    {
+     "label": "Encapsulated Bubble",
+     "id": 103320398162353
+    },
+    {
+     "label": "Epicaricacy",
+     "id": 14159643228
+    },
+    {
+     "label": "Facepalm",
+     "id": 14159613965
+    },
+    {
+     "label": "Fazbore",
+     "id": 14159898276
+    },
+    {
+     "label": "Firework Blast",
+     "id": 99646817747723
+    },
+    {
+     "label": "Flashing Lights",
+     "id": 97555626259994
+    },
+    {
+     "label": "Flexing",
+     "id": 14174163027
+    },
+    {
+     "label": "Flying Fish",
+     "id": 139650555249155
+    },
+    {
+     "label": "Flying Sleigh",
+     "id": 15210137153
+    },
+    {
+     "label": "Freestyle",
+     "id": 14159614861
+    },
+    {
+     "label": "Fresh Flop",
+     "id": 102417970845394
+    },
+    {
+     "label": "Fright Funk",
+     "id": 14174155712
+    },
+    {
+     "label": "Frolic",
+     "id": 135144429913485
+    },
+    {
+     "label": "Frost Drake",
+     "id": 77178991049769
+    },
+    {
+     "label": "Frutiger Floatie",
+     "id": 132139255686690
+    },
+    {
+     "label": "Galactic Bound",
+     "id": 82249616608484
+    },
+    {
+     "label": "Gaming Time",
+     "id": 112706496555571
+    },
+    {
+     "label": "Gangnam",
+     "id": 14159899383
+    },
+    {
+     "label": "Ghastly Grimoire",
+     "id": 133749896075310
+    },
+    {
+     "label": "Ghost Symphony",
+     "id": 120027706848571
+    },
+    {
+     "label": "Ghoulish Galleon",
+     "id": 15146109998
+    },
+    {
+     "label": "Glorp Hoverboard",
+     "id": 85728220343485
+    },
+    {
+     "label": "Glorp Mech",
+     "id": 116245954994967
+    },
+    {
+     "label": "Gmod",
+     "id": 14159615986
+    },
+    {
+     "label": "Goofy Stride",
+     "id": 14159616957
+    },
+    {
+     "label": "Grave Rider",
+     "id": 117875091563798
+    },
+    {
+     "label": "Griddy",
+     "id": 16115870495
+    },
+    {
+     "label": "Gyrating",
+     "id": 16001107600
+    },
+    {
+     "label": "Harp Recital",
+     "id": 128787452287000
+    },
+    {
+     "label": "Headless Baller",
+     "id": 15221578471
+    },
+    {
+     "label": "Headless Horseman",
+     "id": 106109918695838
+    },
+    {
+     "label": "Heaventaker",
+     "id": 14159617850
+    },
+    {
+     "label": "Helios Chariot",
+     "id": 114130649914600
+    },
+    {
+     "label": "Hired",
+     "id": 14159653025
+    },
+    {
+     "label": "Hit The Jackpot",
+     "id": 90325363082736
+    },
+    {
+     "label": "Honey Pool",
+     "id": 98289434170421
+    },
+    {
+     "label": "Hovering Crystal",
+     "id": 118676233306996
+    },
+    {
+     "label": "Ice Fishing",
+     "id": 95812235483127
+    },
+    {
+     "label": "Infectious",
+     "id": 14159621061
+    },
+    {
+     "label": "Irish Jig",
+     "id": 95906680013115
+    },
+    {
+     "label": "Kickback",
+     "id": 14159900442
+    },
+    {
+     "label": "Ladybug Flight",
+     "id": 133489996175451
+    },
+    {
+     "label": "L Dance",
+     "id": 16115871460
+    },
+    {
+     "label": "Leaping Dolphin",
+     "id": 85993838051031
+    },
+    {
+     "label": "Lemonade Stand",
+     "id": 138002750757993
+    },
+    {
+     "label": "Lil Cthulhu",
+     "id": 100199164028035
+    },
+    {
+     "label": "Line Dance",
+     "id": 16319354444
+    },
+    {
+     "label": "Little Jiggy",
+     "id": 14159623766
+    },
+    {
+     "label": "Lotus Swing",
+     "id": 95978398257949
+    },
+    {
+     "label": "Lunar Party",
+     "id": 17799548907
+    },
+    {
+     "label": "M3GAN Dance",
+     "id": 116453439995705
+    },
+    {
+     "label": "Macarena",
+     "id": 17181645790
+    },
+    {
+     "label": "Many Fans",
+     "id": 118431239752594
+    },
+    {
+     "label": "Maraca Time",
+     "id": 126382447917228
+    },
+    {
+     "label": "March Showcase",
+     "id": 15203889417
+    },
+    {
+     "label": "Mashle",
+     "id": 133199063244042
+    },
+    {
+     "label": "Megafly Jet",
+     "id": 131516753817895
+    },
+    {
+     "label": "Moonwalk",
+     "id": 14901667774
+    },
+    {
+     "label": "Mounted Seahorse",
+     "id": 89434608596796
+    },
+    {
+     "label": "Neptunes Throne",
+     "id": 102558302194015
+    },
+    {
+     "label": "Nizmoo",
+     "id": 15230506232
+    },
+    {
+     "label": "Nostalgia",
+     "id": 14159630656
+    },
+    {
+     "label": "Nutcracker",
+     "id": 14174153335
+    },
+    {
+     "label": "Oiia Oiia",
+     "id": 98481776213868
+    },
+    {
+     "label": "Ooga Booga",
+     "id": 108282329268489
+    },
+    {
+     "label": "Outlaw",
+     "id": 124660811722435
+    },
+    {
+     "label": "Parker Pride",
+     "id": 14159902396
+    },
+    {
+     "label": "Paws Claws",
+     "id": 14159903687
+    },
+    {
+     "label": "PBJT",
+     "id": 14159631821
+    },
+    {
+     "label": "Pon Pon",
+     "id": 14159632845
+    },
+    {
+     "label": "Pool Time",
+     "id": 133272494924781
+    },
+    {
+     "label": "Popipopi",
+     "id": 14159904593
+    },
+    {
+     "label": "Popular",
+     "id": 131738917723928
+    },
+    {
+     "label": "Pump It Up",
+     "id": 14753801783
+    },
+    {
+     "label": "Queens Appearance",
+     "id": 91420649432161
+    },
+    {
+     "label": "Raining Tacos",
+     "id": 85163352700544
+    },
+    {
+     "label": "Rambunctious",
+     "id": 14159634912
+    },
+    {
+     "label": "Reanimated",
+     "id": 14159636096
+    },
+    {
+     "label": "Regal Walk",
+     "id": 127167692045349
+    },
+    {
+     "label": "Robot",
+     "id": 127660014320860
+    },
+    {
+     "label": "Robot M3GAN",
+     "id": 91819219524182
+    },
+    {
+     "label": "Rockefeller Street",
+     "id": 100704402775963
+    },
+    {
+     "label": "Rocket",
+     "id": 15210376973
+    },
+    {
+     "label": "Rocking Horse",
+     "id": 73712135264817
+    },
+    {
+     "label": "Rockin Stride",
+     "id": 14159637193
+    },
+    {
+     "label": "Row Boat",
+     "id": 111490086701688
+    },
+    {
+     "label": "Rudolph Mount",
+     "id": 84168444947795
+    },
+    {
+     "label": "Rushin Around",
+     "id": 14901664138
+    },
+    {
+     "label": "Russian Dance",
+     "id": 14159622389
+    },
+    {
+     "label": "Santa Mech",
+     "id": 126869058879059
+    },
+    {
+     "label": "Scorched Earth",
+     "id": 92545205279473
+    },
+    {
+     "label": "See Tinh",
+     "id": 109859560226411
+    },
+    {
+     "label": "Serene Perch",
+     "id": 133220118934935
+    },
+    {
+     "label": "Serious March",
+     "id": 16319338151
+    },
+    {
+     "label": "Shuba Dance",
+     "id": 81539602669834
+    },
+    {
+     "label": "Sit",
+     "id": 14159750329
+    },
+    {
+     "label": "Skateboard Stroll",
+     "id": 93678541659877
+    },
+    {
+     "label": "Ski Spree",
+     "id": 137014765457218
+    },
+    {
+     "label": "Sled Drifting",
+     "id": 135585703208039
+    },
+    {
+     "label": "Sleep",
+     "id": 14159644740
+    },
+    {
+     "label": "Sleepybara",
+     "id": 105344954647079
+    },
+    {
+     "label": "Smile",
+     "id": 107122418148038
+    },
+    {
+     "label": "Smug",
+     "id": 14159645641
+    },
+    {
+     "label": "Snail Mail",
+     "id": 81525704465170
+    },
+    {
+     "label": "Snowman Construction",
+     "id": 140507718773597
+    },
+    {
+     "label": "Snowmobile Cruise",
+     "id": 14159646570
+    },
+    {
+     "label": "Spirited Away",
+     "id": 116205703703267
+    },
+    {
+     "label": "Star Power",
+     "id": 14753811014
+    },
+    {
+     "label": "Stealthy Box",
+     "id": 105612562119321
+    },
+    {
+     "label": "Stride",
+     "id": 14159647651
+    },
+    {
+     "label": "Submarine Ride",
+     "id": 98408147537595
+    },
+    {
+     "label": "Summer Days",
+     "id": 104884490513945
+    },
+    {
+     "label": "Summer Lowrider",
+     "id": 87374525819163
+    },
+    {
+     "label": "Swag Walk",
+     "id": 14159648724
+    },
+    {
+     "label": "Tank",
+     "id": 15210579392
+    },
+    {
+     "label": "Texas Style",
+     "id": 14159649781
+    },
+    {
+     "label": "Thriller",
+     "id": 14159650800
+    },
+    {
+     "label": "Touch Grass",
+     "id": 14753985261
+    },
+    {
+     "label": "T Pose",
+     "id": 14159907068
+    },
+    {
+     "label": "Turkey Jockey",
+     "id": 133976958276887
+    },
+    {
+     "label": "Turtle Hobble",
+     "id": 107879228026453
+    },
+    {
+     "label": "Twist",
+     "id": 136793361161516
+    },
+    {
+     "label": "Valentine Computer",
+     "id": 104500740429090
+    },
+    {
+     "label": "Werewolf Howl",
+     "id": 14159619058
+    },
+    {
+     "label": "Wess",
+     "id": 98805077475600
+    },
+    {
+     "label": "Wicker Beast",
+     "id": 116582484217672
+    },
+    {
+     "label": "Windup Dance",
+     "id": 14159651854
+    },
+    {
+     "label": "Wind Up Pose",
+     "id": 90820616025427
+    },
+    {
+     "label": "Winged Royal Sit",
+     "id": 129687167170884
+    },
+    {
+     "label": "Winter Melody",
+     "id": 89463018603975
+    },
+    {
+     "label": "Winter Of 85",
+     "id": 78517050084417
+    },
+    {
+     "label": "Winter Ride",
+     "id": 97483074274722
+    },
+    {
+     "label": "Writhing",
+     "id": 14159907988
+    },
+    {
+     "label": "Xylobone",
+     "id": 138844075606479
+    },
+    {
+     "label": "Zen Serenity",
+     "id": 14159743502
+    },
+    {
+     "label": "Zombie Raptor",
+     "id": 108377159016502
+    }
+   ]
+  },
+  "5203828273": {
+   "name": "Dress To Impress",
+   "packs": [
+    {
+     "label": "DTI Woman",
+     "slots": {
+      "idle1": 18110807486,
+      "idle2": 18110814582,
+      "walk": 18322253389,
+      "run": 18322246554,
+      "jump": 71742020385396,
+      "fall": 138378894532147
+     }
+    },
+    {
+     "label": "DTI Man",
+     "slots": {
+      "idle1": 124943626625045,
+      "idle2": 124943626625045,
+      "walk": 119419556426262,
+      "run": 70653521919910,
+      "jump": 123309199443159,
+      "fall": 134580764823874
+     }
+    },
+    {
+     "label": "Ice Skating",
+     "slots": {
+      "idle1": 139605597354191,
+      "idle2": 139605597354191,
+      "walk": 73854393766327,
+      "run": 73854393766327,
+      "jump": 102400662266143
+     }
+    },
+    {
+     "label": "Cat",
+     "slots": {
+      "idle1": 86452412907137,
+      "idle2": 86452412907137,
+      "walk": 101754865017119,
+      "run": 101754865017119
+     }
+    }
+   ],
+   "emote_ids": [
+    {
+     "label": "Lana Idle",
+     "id": 126760928076900
+    },
+    {
+     "label": "Nail Tech",
+     "id": 87429106903516
+    },
+    {
+     "label": "Sit",
+     "id": 17491049952
+    },
+    {
+     "label": "Sit (Man)",
+     "id": 17509187827
+    }
+   ]
+  },
+  "321778215": {
+   "name": "Royale High",
+   "packs": [
+    {
+     "label": "Royale High",
+     "slots": {
+      "idle1": 4510671508,
+      "idle2": 4510671508,
+      "walk": 4510892369,
+      "run": 4510892369
+     }
+    }
+   ],
+   "emote_ids": [
+    {
+     "label": "Cheer",
+     "id": 3192785020
+    },
+    {
+     "label": "Giggle",
+     "id": 3130744933
+    },
+    {
+     "label": "Wave",
+     "id": 1450500841
+    },
+    {
+     "label": "Laugh",
+     "id": 1380031005
+    },
+    {
+     "label": "Mad",
+     "id": 3192852796
+    },
+    {
+     "label": "Meditate",
+     "id": 1450512548
+    },
+    {
+     "label": "No",
+     "id": 3192829826
+    },
+    {
+     "label": "Twirl",
+     "id": 1450530858
+    },
+    {
+     "label": "Cry",
+     "id": 1378640042
+    },
+    {
+     "label": "Thinking",
+     "id": 3192876216
+    },
+    {
+     "label": "Shrug",
+     "id": 3192815502
+    },
+    {
+     "label": "Scared",
+     "id": 1380005663
+    },
+    {
+     "label": "Gasp",
+     "id": 1379963275
+    },
+    {
+     "label": "Yes",
+     "id": 3192843811
+    },
+    {
+     "label": "Airplane Pose",
+     "id": 3273012321
+    }
+   ]
+  },
+  "111958650": {
+   "name": "Arsenal",
+   "packs": [],
+   "emote_ids": [
+    {
+     "label": "Aerostepping",
+     "id": 2601875869
+    },
+    {
+     "label": "Bass",
+     "id": 2804019904
+    },
+    {
+     "label": "Bellringer",
+     "id": 6168699850
+    },
+    {
+     "label": "Big Haul",
+     "id": 117930273721889
+    },
+    {
+     "label": "Boasting Jump",
+     "id": 9129775281
+    },
+    {
+     "label": "Booyah",
+     "id": 9129779440
+    },
+    {
+     "label": "Brew",
+     "id": 2596579729
+    },
+    {
+     "label": "Bubble Blower",
+     "id": 4686153483
+    },
+    {
+     "label": "Cam Cap",
+     "id": 101565796174176
+    },
+    {
+     "label": "Campfire",
+     "id": 4522857786
+    },
+    {
+     "label": "Candy Cane Dance",
+     "id": 11868485132
+    },
+    {
+     "label": "Carol",
+     "id": 8301497943
+    },
+    {
+     "label": "Cawfee",
+     "id": 2596579767
+    },
+    {
+     "label": "Chilling Out",
+     "id": 9894993801
+    },
+    {
+     "label": "Chocolate For You",
+     "id": 4687276224
+    },
+    {
+     "label": "Coolify",
+     "id": 3228964331
+    },
+    {
+     "label": "Cranium Crowd",
+     "id": 18493417449
+    },
+    {
+     "label": "Crazy Chainsaw",
+     "id": 5822705079
+    },
+    {
+     "label": "Drums",
+     "id": 7043557335
+    },
+    {
+     "label": "Egg Toss",
+     "id": 12871264226
+    },
+    {
+     "label": "Extreme Power",
+     "id": 9894898233
+    },
+    {
+     "label": "Fire Storm",
+     "id": 9894908686
+    },
+    {
+     "label": "Frosty Friend",
+     "id": 4524044972
+    },
+    {
+     "label": "Funky Fresh",
+     "id": 6873555829
+    },
+    {
+     "label": "Groovy Grill",
+     "id": 3226145532
+    },
+    {
+     "label": "Headtrick",
+     "id": 5819194191
+    },
+    {
+     "label": "Heart",
+     "id": 8829645307
+    },
+    {
+     "label": "Hotdog",
+     "id": 6864769036
+    },
+    {
+     "label": "Hoverboard",
+     "id": 13913498568
+    },
+    {
+     "label": "Ice Cream",
+     "id": 7047578758
+    },
+    {
+     "label": "Jitter",
+     "id": 7854465937
+    },
+    {
+     "label": "Koi Ride",
+     "id": 18493592432
+    },
+    {
+     "label": "Lightning",
+     "id": 9680149130
+    },
+    {
+     "label": "Loud Laugh",
+     "id": 4529380306
+    },
+    {
+     "label": "Man Standing",
+     "id": 2510196951
+    },
+    {
+     "label": "No Touchin'",
+     "id": 2805054405
+    },
+    {
+     "label": "Rocket Arms",
+     "id": 15816391780
+    },
+    {
+     "label": "Rocket Blast",
+     "id": 112817353078756
+    },
+    {
+     "label": "Screens",
+     "id": 14867235149
+    },
+    {
+     "label": "Showtime Swing",
+     "id": 4802193849
+    },
+    {
+     "label": "Sixty Seven",
+     "id": 113384021755907
+    },
+    {
+     "label": "Skateboard",
+     "id": 3725767158
+    },
+    {
+     "label": "Skillful Blade",
+     "id": 9129776951
+    },
+    {
+     "label": "Soulgate",
+     "id": 11812320844
+    },
+    {
+     "label": "Startle",
+     "id": 5814377706
+    },
+    {
+     "label": "Stoic Pillars",
+     "id": 9894934363
+    },
+    {
+     "label": "Thriller",
+     "id": 4174360426
+    },
+    {
+     "label": "UFO II",
+     "id": 5593423630
+    },
+    {
+     "label": "Wall Flip",
+     "id": 8796498353
     }
    ]
   }
