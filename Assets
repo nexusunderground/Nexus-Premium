@@ -477,6 +477,10 @@
    "id": 10714388352
   },
   {
+   "label": "Pirate Pose",
+   "id": 885515365
+  },
+  {
    "label": "Point",
    "id": 507770453
   },
@@ -1046,6 +1050,11 @@
    "id": "10714388352"
   },
   {
+   "label": "Pirate Pose",
+   "kind": "single",
+   "id": "885515365"
+  },
+  {
    "label": "Point",
    "kind": "single",
    "id": "507770453"
@@ -1190,5 +1199,321 @@
    "kind": "single",
    "id": "10714089137"
   }
- ]
+ ],
+ "games": {
+  "6035872082": {
+   "name": "Rivals",
+   "packs": [],
+   "emote_ids": [
+    {
+     "label": "AAAND.. CUT!",
+     "id": 76947942879532
+    },
+    {
+     "label": "Agree",
+     "id": 85429197687197
+    },
+    {
+     "label": "Bad Boy",
+     "id": 73734934753530
+    },
+    {
+     "label": "Bad Feeling",
+     "id": 113081315310439
+    },
+    {
+     "label": "Busting A Move",
+     "id": 79831320697486
+    },
+    {
+     "label": "Candy Dance",
+     "id": 134602631330428
+    },
+    {
+     "label": "Coin Block",
+     "id": 95053547196006
+    },
+    {
+     "label": "Coo Coo",
+     "id": 125921589993721
+    },
+    {
+     "label": "Cream Cheese Honey",
+     "id": 71250144811352
+    },
+    {
+     "label": "Criss Cross",
+     "id": 95986480266032
+    },
+    {
+     "label": "Denial",
+     "id": 81555757574094
+    },
+    {
+     "label": "Do That Thang",
+     "id": 126075481350498
+    },
+    {
+     "label": "Facepalm",
+     "id": 103862270973168
+    },
+    {
+     "label": "Flex",
+     "id": 110098633210491
+    },
+    {
+     "label": "Giant Camera",
+     "id": 73203002019666
+    },
+    {
+     "label": "Gothstar",
+     "id": 95019673815379
+    },
+    {
+     "label": "Handgun Idle",
+     "id": 18242575655
+    },
+    {
+     "label": "Hollywoodin'",
+     "id": 121786198453120
+    },
+    {
+     "label": "Horsey",
+     "id": 90957073891780
+    },
+    {
+     "label": "Illumina Storm",
+     "id": 77038993402535
+    },
+    {
+     "label": "It's Time",
+     "id": 137924113002985
+    },
+    {
+     "label": "Kneel",
+     "id": 84754316528381
+    },
+    {
+     "label": "Knife Idle",
+     "id": 18242567074
+    },
+    {
+     "label": "New Year Sparklers",
+     "id": 93712852727557
+    },
+    {
+     "label": "Off of You",
+     "id": 105875604689697
+    },
+    {
+     "label": "Old Timer",
+     "id": 109007831000004
+    },
+    {
+     "label": "Police Car",
+     "id": 131715664984592
+    },
+    {
+     "label": "Portal Glitch",
+     "id": 114622720984788
+    },
+    {
+     "label": "RIA26 Best Studio",
+     "id": 84334527267845
+    },
+    {
+     "label": "ROFL",
+     "id": 73786487009083
+    },
+    {
+     "label": "Round & Round",
+     "id": 104273989039620
+    },
+    {
+     "label": "Runner",
+     "id": 86361066692818
+    },
+    {
+     "label": "Salty",
+     "id": 72081093559633
+    },
+    {
+     "label": "Scoot",
+     "id": 95363177241235
+    },
+    {
+     "label": "Selfie",
+     "id": 87719925359671
+    },
+    {
+     "label": "Shivering",
+     "id": 102458102253574
+    },
+    {
+     "label": "Shoulder Brush",
+     "id": 119282539520778
+    },
+    {
+     "label": "Side To Side",
+     "id": 77255514751814
+    },
+    {
+     "label": "Sleigh Ride",
+     "id": 109002557953309
+    },
+    {
+     "label": "Smile",
+     "id": 98020061651338
+    },
+    {
+     "label": "Snow Angels",
+     "id": 93924392025280
+    },
+    {
+     "label": "Standoff",
+     "id": 99108872539510
+    },
+    {
+     "label": "Step Dancing",
+     "id": 138552028009125
+    },
+    {
+     "label": "Stomp Stomp",
+     "id": 123043349037580
+    },
+    {
+     "label": "Summer Days",
+     "id": 102680180184838
+    },
+    {
+     "label": "Superhero",
+     "id": 115000869501227
+    },
+    {
+     "label": "Surfing",
+     "id": 126498832296593
+    },
+    {
+     "label": "Take Flight",
+     "id": 93066817376368
+    },
+    {
+     "label": "Take The L",
+     "id": 104639476409829
+    },
+    {
+     "label": "Tango",
+     "id": 88145538779312
+    },
+    {
+     "label": "Think",
+     "id": 133733650708343
+    },
+    {
+     "label": "Tiptoe",
+     "id": 104184203029073
+    },
+    {
+     "label": "Vegetable",
+     "id": 95292230449040
+    },
+    {
+     "label": "Warpmaker",
+     "id": 118879812674727
+    },
+    {
+     "label": "Whimsical",
+     "id": 76972261050513
+    },
+    {
+     "label": "Witch Waltz",
+     "id": 111768394484614
+    },
+    {
+     "label": "X Marks The Spot",
+     "id": 113838171758638
+    },
+    {
+     "label": "Yummy Cake",
+     "id": 100896527733090
+    },
+    {
+     "label": "Zombie Walk",
+     "id": 72355887565329
+    },
+    {
+     "label": "Bad Mood (finisher)",
+     "id": 117617903344124
+    },
+    {
+     "label": "BONK! (finisher)",
+     "id": 8772757943
+    },
+    {
+     "label": "Broom Ride (finisher)",
+     "id": 88849696131948
+    },
+    {
+     "label": "David (finisher)",
+     "id": 8970426667
+    },
+    {
+     "label": "DRIP (finisher)",
+     "id": 75135831189576
+    },
+    {
+     "label": "Erased (finisher)",
+     "id": 127603537315711
+    },
+    {
+     "label": "Falling Icicles (finisher)",
+     "id": 11793532112
+    },
+    {
+     "label": "Grapple Hooked (finisher)",
+     "id": 114897276671565
+    },
+    {
+     "label": "Hooked (finisher)",
+     "id": 114897276671565
+    },
+    {
+     "label": "Pixel Coins (finisher)",
+     "id": 92069080239032
+    },
+    {
+     "label": "Reaper (finisher)",
+     "id": 120595076879747
+    },
+    {
+     "label": "RIP (finisher)",
+     "id": 75135831189576
+    },
+    {
+     "label": "Sleigh Away (finisher)",
+     "id": 88849696131948
+    },
+    {
+     "label": "Snowballed (finisher)",
+     "id": 11793475695
+    },
+    {
+     "label": "Spotlight (finisher)",
+     "id": 137535222443774
+    },
+    {
+     "label": "Standing Ovation (finisher)",
+     "id": 135829840196693
+    },
+    {
+     "label": "Tough Crowd (finisher)",
+     "id": 13866843580
+    },
+    {
+     "label": "Water Balloons (finisher)",
+     "id": 11793475695
+    }
+   ]
+  }
+ }
 }
