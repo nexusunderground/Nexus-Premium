@@ -1,4 +1,4 @@
 [nexus]
-version = "6.0.8"
-changelog = "Added new features, fixes and optimisations. Nexus has its own offsets for Roblox (Dumper in Dev Tools)!"
+version = "7.0.0"
+changelog = "World scenes, new chams styles, game animations, Glide & Dash, rebuilt menu and fixes."
 mandatory = true
