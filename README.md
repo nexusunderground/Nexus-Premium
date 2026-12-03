@@ -1,6 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35834634/README.md)
-
-[![Nexus 7.0 showcase](docs/v7/features/focus_pink.jpg)](https://nexusunderground.github.io/Nexus-Premium/)
+[![Nexus 7.0 showcase](docs/v7/banner.jpg)](https://nexusunderground.github.io/Nexus-Premium/)
 # Nexus-Premium
 ```
 ╔════════════════════════════════════════════════╗
