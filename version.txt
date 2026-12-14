@@ -1,4 +1,4 @@
 [nexus]
-version = "7.0.1"
-changelog = "World scenes, new chams styles, game animations, Glide & Dash, rebuilt menu and fixes."
+version = "7.0.2"
+changelog = "Updated ui and features. fixes too "
 mandatory = true
