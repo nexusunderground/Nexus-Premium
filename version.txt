@@ -1,4 +1,4 @@
 [nexus]
-version = "7.0.3"
-changelog = "More game support systems added, and general improvements!"
+version = "8.0.0"
+changelog = "NEW LUAVM, Nexus Hub and internal support!"
 mandatory = true
