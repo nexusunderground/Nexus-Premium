@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nexus Underground 7.0</title>
-<meta name="description" content="Nexus Underground 7.0: thirteen one-click world scenes, twelve native chams styles, animations for twelve games and a rebuilt menu.">
-<meta property="og:title" content="Nexus Underground 7.0">
-<meta property="og:description" content="Thirteen world scenes, twelve native chams styles, animations for twelve games and a rebuilt menu.">
-<meta property="og:image" content="https://nexusunderground.github.io/Nexus-Premium/v7/poster.jpg">
+<title>Nexus Underground 8.1</title>
+<meta name="description" content="Nexus Underground 8.1: twelve one-click world scenes, chams in every style, a script editor and runner, and Nexus Hub for over 30 games.">
+<meta property="og:title" content="Nexus Underground 8.1">
+<meta property="og:description" content="Twelve one-click world scenes, chams in every style, a script editor and runner, and Nexus Hub for over 30 games.">
+<meta property="og:image" content="https://nexusunderground.github.io/Nexus-Premium/v8/poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -113,7 +113,7 @@ section{padding-block:clamp(56px,8vw,96px)}
 .view .cap span{color:var(--dim)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .tile{all:unset;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--panel);position:relative}
-.tile img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 60%;transform:scale(1.9);transform-origin:50% 64%}
+.tile img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 50%;transform:scale(1.45);transform-origin:50% 55%}
 .tile span{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;font:600 12px var(--f-display);letter-spacing:.03em;background:linear-gradient(transparent,rgba(7,9,13,.92))}
 .tile:hover{border-color:#3a4256}
 .tile[aria-pressed="true"]{border-color:var(--live);box-shadow:0 0 0 1px var(--live)}
@@ -178,9 +178,9 @@ footer .gold{color:var(--gold)}
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/mark.png" alt="" width="32" height="32"><b>Nexus Underground</b><span>7.0</span></a>
+    <a class="brand" href="#top"><img src="img/mark.png" alt="" width="32" height="32"><b>Nexus Underground</b><span>8.1</span></a>
     <nav class="links" aria-label="Sections">
-      <a href="#scenes">Scenes</a><a href="#chams">Chams</a><a href="#animations">Animations</a><a href="#menu">Menu</a><a href="#new">What's new</a>
+      <a href="#scenes">Scenes</a><a href="#chams">Chams</a><a href="#scripts">Scripts</a><a href="#animations">Animations</a><a href="#menu">Menu</a><a href="#new">What's new</a>
     </nav>
     <a class="cta" href="https://tr.ee/NexusD" target="_blank" rel="noopener">Join the Discord</a>
   </div>
@@ -188,17 +188,17 @@ footer .gold{color:var(--gold)}
 
 <main id="top">
   <div class="wrap hero">
-    <div class="kicker">Roblox overlay · Version 7.0</div>
+    <div class="kicker">Roblox overlay · Version 8.1</div>
     <h1>Restyle the game. <em>Read every player.</em></h1>
-    <p>Thirteen one-click world scenes, twelve native chams styles drawn by Roblox's own renderer, animations for twelve games, and a menu rebuilt page by page.</p>
+    <p>Write and run scripts in the built-in editor, start Nexus Hub with one click, and see every player in the style you like: native chams, outlines, mesh, boxes and skeletons.</p>
     <div class="stats">
-      <div><b>13</b><span>world scenes</span></div>
-      <div><b>12</b><span>chams styles</span></div>
-      <div><b>12</b><span>games with animations</span></div>
-      <div><b>407</b><span>offsets, found by Nexus</span></div>
+      <div><b>82 / 86</b><span>sUNC, best run</span></div>
+      <div><b>30+</b><span>games in Nexus Hub</span></div>
+      <div><b>12</b><span>world scenes</span></div>
+      <div><b>15</b><span>chams styles</span></div>
     </div>
     <div class="player">
-      <video controls preload="metadata" playsinline poster="v7/poster.jpg" src="nexus_showcase_v7.mp4"></video>
+      <video controls preload="metadata" playsinline poster="v8/poster.jpg" src="nexus_showcase_v8.mp4"></video>
     </div>
   </div>
 
@@ -211,8 +211,8 @@ footer .gold{color:var(--gold)}
       </div>
 
       <div class="compare" id="compare" style="--pos:50%">
-        <img class="under" id="imgR" src="v7/scenes/01_golden_hour.jpg" alt="" width="1600" height="900">
-        <img class="over" id="imgL" src="v7/scenes/00_game_own.jpg" alt="" width="1600" height="900">
+        <img class="under" id="imgR" src="v8/scenes/01_golden_hour.jpg" alt="" width="1600" height="900">
+        <img class="over" id="imgL" src="v8/scenes/00_game_own.jpg" alt="" width="1600" height="900">
         <div class="bar"></div>
         <div class="knob" aria-hidden="true">⇆</div>
         <span class="tag l" id="tagL">Game's own</span>
@@ -234,24 +234,45 @@ footer .gold{color:var(--gold)}
   <section id="chams" aria-labelledby="chams-h">
     <div class="wrap">
       <div class="head">
-        <div class="kicker">ESP › Chams › Native chams</div>
-        <h2 id="chams-h">Twelve chams styles, drawn by Roblox itself.</h2>
+        <div class="kicker">Chams › Native</div>
+        <h2 id="chams-h">Eight native styles, drawn by Roblox itself.</h2>
         <p>Native chams recolour players inside Roblox's own renderer, so they sit in the scene with real depth instead of floating on top. Every style follows your team, target and distance colours.</p>
       </div>
       <div class="chams">
         <figure class="view" style="margin:0">
-          <img id="chamsImg" src="v7/chams/06_neon.jpg" alt="The Neon chams style on a player" width="1280" height="720">
-          <figcaption class="cap"><strong id="chamsName">Neon</strong><span id="chamsNote">Pale glowing core, deep colour at the edges and a soft halo.</span></figcaption>
+          <img id="chamsImg" src="v8/chams/04_highlight.jpg" alt="The Highlight chams style on a player" width="1280" height="720">
+          <figcaption class="cap"><strong id="chamsName">Highlight</strong><span id="chamsNote">One colour for the body, another for its outline.</span></figcaption>
         </figure>
         <div class="grid" id="chamsGrid" role="group" aria-label="Chams styles"></div>
       </div>
       <div class="spot">
-        <figure><img src="v7/features/neon_pink.jpg" alt="The Neon chams style in pink with Bloom glow" width="1280" height="720" loading="lazy"><figcaption><b>Neon + Bloom glow</b><span>Any colour; here pink, with the game's own bloom for a real halo.</span></figcaption></figure>
-        <figure><img src="v7/features/focus_pink.jpg" alt="The Focus scene: a dark world with only the glowing player lit" width="1600" height="900" loading="lazy"><figcaption><b>Focus</b><span>Hold one key and the world goes dark. Only players stay lit.</span></figcaption></figure>
+        <figure><img src="v8/features/camo.jpg" alt="Mesh chams in camo, seen through a wall" width="1280" height="720" loading="lazy"><figcaption><b>Mesh: Camo</b><span>Camo, Carbon, Scanlines, Gold and Wire, through walls too.</span></figcaption></figure>
+        <figure><img src="v8/features/esp_all.jpg" alt="Boxes, skeletons, tracers and chams on two players" width="1600" height="900" loading="lazy"><figcaption><b>Everything at once</b><span>Boxes, skeletons, health, tracers and chams together.</span></figcaption></figure>
       </div>      <div class="facts">
         <div><b>Show on me</b><span>Try any style on your own character. No other player needed.</span></div>
         <div><b>Focus key</b><span>Hold it and the world goes dark, so only players stand out.</span></div>
         <div><b>Through walls</b><span>Players behind walls drawn by the engine, with an optional wall-check colour.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scripts" aria-labelledby="scripts-h">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker">LuaVM › Editor, Find scripts, Nexus Hub</div>
+        <h2 id="scripts-h">Scripts, and a hub of its own.</h2>
+        <p>LuaVM runs Luau scripts from Nexus. Write your own with live error checks, or search four script sites from the menu. Nexus Hub is included, with no key.</p>
+      </div>
+      <div class="spot">
+        <figure><img src="v8/features/editor.jpg" alt="A short script in the LuaVM editor and the glowing character it makes" width="1600" height="900" loading="lazy"><figcaption><b>Editor</b><span>Six lines, press Run, and the character glows.</span></figcaption></figure>
+        <figure><img src="v8/features/hub.jpg" alt="Nexus Hub open in the game with ESP on two characters" width="1600" height="900" loading="lazy"><figcaption><b>Nexus Hub</b><span>ESP, chams, aim, movement, scenes, and pages for over 30 games.</span></figcaption></figure>
+        <figure><img src="v8/features/dex.jpg" alt="The DEX explorer with a Humanoid's live properties" width="1600" height="900" loading="lazy"><figcaption><b>DEX explorer</b><span>Search the whole game and edit values live.</span></figcaption></figure>
+        <figure><img src="v8/features/spy.jpg" alt="Remote spy listing calls with their values" width="1600" height="900" loading="lazy"><figcaption><b>Remote spy</b><span>Every call the game makes, as it happens.</span></figcaption></figure>
+      </div>
+      <div class="facts">
+        <div><b>sUNC 82 of 86</b><span><a href="https://r.sunc.su/8iH6OIcOhF" target="_blank" rel="noopener">See the result</a> (Nexus 8.0.0)</span></div>
+        <div><b>Myriad 138 of 141</b><span><a href="https://myriad.tools/view/s/572c02cf32" target="_blank" rel="noopener">See the result</a></span></div>
+        <div><b>UNC 81 of 83</b><span>Run any of the three yourself from the Score tab.</span></div>
       </div>
     </div>
   </section>
@@ -271,21 +292,21 @@ footer .gold{color:var(--gold)}
           <span>Rivals</span><span>Blade Ball</span><span>Arsenal</span><span>Blox Fruits</span><span>Brookhaven RP</span><span>Fisch</span><span>Evade</span><span>Dress To Impress</span><span>Royale High</span><span>Prison Life</span><span>99 Nights in the Forest</span><span>The Strongest Battlegrounds</span>
         </div>
       </div>
-      <img class="shot" src="v7/menu/05_player.jpg" alt="The Animations card on the Player page, with packs in the shuffle list" width="922" height="642" loading="lazy">
+      <img class="shot" src="v8/menu/06_player.jpg" alt="The Animations card on the Player page, with packs in the shuffle list" width="922" height="642" loading="lazy">
     </div>
   </section>
 
   <section id="menu" aria-labelledby="menu-h">
     <div class="wrap">
       <div class="head">
-        <div class="kicker">Press F7 in game</div>
+        <div class="kicker">Press Insert in game</div>
         <h2 id="menu-h">Inside the menu.</h2>
-        <p>Every page, redesigned. Pick a page to see it as it looks in 7.0.</p>
+        <p>Every page, redesigned. Pick a page to see it as it looks in 8.1.</p>
       </div>
       <div class="tour" data-tour>
         <div class="list" role="tablist" aria-label="Menu pages"></div>
         <figure class="page">
-          <img src="v7/menu/01_overview.jpg" alt="The Overview page of the Nexus menu" width="922" height="642">
+          <img src="v8/menu/01_overview.jpg" alt="The Overview page of the Nexus menu" width="922" height="642">
           <figcaption><strong>Overview</strong><span></span></figcaption>
         </figure>
       </div>
@@ -295,32 +316,32 @@ footer .gold{color:var(--gold)}
   <section id="new" aria-labelledby="new-h">
     <div class="wrap">
       <div class="head">
-        <div class="kicker">Since 6.0.8</div>
-        <h2 id="new-h">New in 7.0.</h2>
+        <div class="kicker">Since 7.0</div>
+        <h2 id="new-h">New in 8.1.</h2>
       </div>
       <div class="new">
-        <div><span class="tag">World</span><h3>Scenes and a moving sun</h3><p>Thirteen looks in one click, a day and night cycle from one to sixty minutes, and custom lighting that now really changes the game.</p></div>
-        <div><span class="tag">Chams</span><h3>New styles, true outlines</h3><p>Neon, Metal, Glass and Ghost are new. Silhouette and CS Glow trace the whole body, with Exposure and Bloom glow to tune them.</p></div>
-        <div><span class="tag">Chams</span><h3>Show on me and Focus</h3><p>Preview any style on yourself, or hold the Focus key to black out the world so only players stand out.</p></div>
-        <div><span class="tag">Player</span><h3>Animations for twelve games</h3><p>Roblox packs and emotes everywhere, each game's own list with game tags, a live preview on your avatar, and shuffle.</p></div>
-        <div><span class="tag">Menu</span><h3>Rebuilt pages</h3><p>New Hotkeys, Player, World, Settings and About pages, plus a screen layout map to move the hotkey panel, toasts, radar and game HUDs.</p></div>
-        <div><span class="tag">Movement</span><h3>Glide and Dash</h3><p>Hold Space in the air to float down slowly, or tap one key for a burst the way you are moving.</p></div>
-        <div><span class="tag">Chams</span><h3>Touched-up styles</h3><p>Rainbow now shows real bands across the body, Heat burns warm whatever your colour, and Neon keeps its colour in the core.</p></div>
-        <div><span class="tag">Stability</span><h3>Fixes that matter</h3><p>No more silent exits in big games, settings always saved on exit, and offsets found entirely by Nexus after every Roblox update.</p></div>
+        <div><span class="tag">LuaVM</span><h3>Write and run scripts</h3><p>An editor with live error checks, a library for your scripts, and search across four script sites.</p></div>
+        <div><span class="tag">Nexus Hub</span><h3>One click, no key</h3><p>ESP, chams, aim, movement and world scenes drawn in the game itself, with pages for over 30 games.</p></div>
+        <div><span class="tag">Chams</span><h3>A page of its own</h3><p>Outline, Boxes, Native and Mesh side by side, each with its own look and its cost in fps.</p></div>
+        <div><span class="tag">Chams</span><h3>Boxes that fit</h3><p>Outline and Boxes now follow the real shape of the body.</p></div>
+        <div><span class="tag">Movement</span><h3>Follow and Fling</h3><p>Stay a set distance from a player, with new orbit paths and a preview in the menu.</p></div>
+        <div><span class="tag">Games</span><h3>More games</h3><p>Blox Fruits, DOORS, Fisch, Forsaken, Evade, Dead Rails, Violence District and more.</p></div>
+        <div><span class="tag">Tools</span><h3>DEX and Remote spy</h3><p>A property editor, script search, and the values of each call.</p></div>
+        <div><span class="tag">Security</span><h3>Hardened build</h3><p>Key parts now come from the server after you sign in.</p></div>
       </div>
     </div>
   </section>
 
   <div class="wrap">
     <div class="join">
-      <div><h2>Get Nexus 7.0</h2><p>Updates, help and new games are announced on the Discord first.</p></div>
+      <div><h2>Get Nexus 8.1</h2><p>Updates, help and new games are announced on the Discord first.</p></div>
       <a class="cta" href="https://tr.ee/NexusD" target="_blank" rel="noopener">Join the Discord</a>
     </div>
   </div>
 </main>
 
 <footer>
-  <div class="wrap"><span>Nexus Underground · v7.0.0 · <span class="gold">Lifetime</span></span><a href="https://tr.ee/NexusD" target="_blank" rel="noopener">tr.ee/NexusD</a></div>
+  <div class="wrap"><span>Nexus Underground · v8.1.0 · <span class="gold">Lifetime</span></span><a href="https://tr.ee/NexusD" target="_blank" rel="noopener">tr.ee/NexusD</a></div>
 </footer>
 
 <script>
@@ -347,7 +368,7 @@ footer .gold{color:var(--gold)}
   var tagL = document.getElementById("tagL"), tagR = document.getElementById("tagR");
   var note = document.getElementById("sceneNote");
   var left = 0, right = 1;
-  function src(i) { return "v7/scenes/" + SCENES[i][0] + ".jpg"; }
+  function src(i) { return "v8/scenes/" + SCENES[i][0] + ".jpg"; }
   function chipRow(el, side) {
     SCENES.forEach(function (s, i) {
       var b = document.createElement("button");
@@ -394,21 +415,17 @@ footer .gold{color:var(--gold)}
   var STYLES = [
     ["01_clay", "Clay", "Matte and lit from above, so the body's shape reads clearly."],
     ["02_solid", "Solid", "One flat colour: the strongest contrast at any range."],
-    ["03_silhouette", "Silhouette", "An outline around the whole body with a light tint inside."],
-    ["04_cs_glow", "CS Glow", "A wide glowing outline and a faint fill."],
-    ["05_highlight", "Highlight", "Fill in the player's colour with its own outline colour."],
-    ["06_neon", "Neon", "Pale glowing core, deep colour at the edges and a soft halo."],
-    ["07_glass", "Glass", "Tinted glass with bright edges, readable on bright maps."],
-    ["08_ghost", "Ghost", "A see-through body with glowing edges."],
-    ["09_metal", "Metal", "Polished chrome tinted by the player's colour."],
-    ["10_prism", "Prism", "Colour that shifts with the viewing angle."],
-    ["11_heat", "Heat", "A warm glow rising from the edges; flickers when animated."],
-    ["12_rainbow", "Rainbow", "Rainbow bands across the body, always moving."]
+    ["03_cs_glow", "CS Glow", "A wide glowing outline and a faint fill."],
+    ["04_highlight", "Highlight", "One colour for the body, another for its outline."],
+    ["05_neon", "Neon", "Glowing core, deep colour at the edges and a soft halo."],
+    ["06_glass", "Glass", "Tinted glass with bright edges, readable on bright maps."],
+    ["07_metal", "Metal", "Polished chrome tinted by the player's colour."],
+    ["08_rainbow", "Rainbow", "Rainbow bands across the body, always moving."]
   ];
   var grid = document.getElementById("chamsGrid");
   var big = document.getElementById("chamsImg"), bigName = document.getElementById("chamsName"), bigNote = document.getElementById("chamsNote");
   function pickStyle(i) {
-    var s = STYLES[i], url = "v7/chams/" + s[0] + ".jpg";
+    var s = STYLES[i], url = "v8/chams/" + s[0] + ".jpg";
     Array.prototype.forEach.call(grid.children, function (b, j) { b.setAttribute("aria-pressed", i === j); });
     bigName.textContent = s[1]; bigNote.textContent = s[2]; big.alt = "The " + s[1] + " chams style on a player";
     if (big.getAttribute("src") !== url) {
@@ -419,34 +436,35 @@ footer .gold{color:var(--gold)}
   STYLES.forEach(function (s, i) {
     var b = document.createElement("button");
     b.className = "tile"; b.type = "button";
-    b.innerHTML = '<img src="v7/chams/' + s[0] + '.jpg" alt="" loading="lazy" width="1280" height="720"><span>' + s[1] + "</span>";
+    b.innerHTML = '<img src="v8/chams/' + s[0] + '.jpg" alt="" loading="lazy" width="1280" height="720"><span>' + s[1] + "</span>";
     b.addEventListener("click", function () { pickStyle(i); });
     grid.appendChild(b);
   });
-  pickStyle(5);
+  pickStyle(3);
 
   // ── Menu tour ───────────────────────────────────────────────────────────
   var PAGES = [
     ["01_overview", "Overview", "Your account, live overlay FPS, what is switched on, quick toggles and the server you are in."],
-    ["02_esp", "ESP", "Boxes, labels, radar and native chams, split into six tabs from Players to Preview."],
-    ["03_aim", "Aim", "Assist, camera, silent, mouse and magic bullet, with shared targeting rules."],
-    ["04_movement", "Movement", "Fly, walk speed, jump, teleport and the rest of getting around."],
-    ["04b_movement_air", "Movement: new", "Glide (hold Space to float down) and Dash (a burst on one key), next to no fall damage and noclip."],
-    ["05_player", "Player", "Animations for every game, character options and hitboxes."],
-    ["06_camera", "Camera", "Crosshair, scope line, FOV changer, free camera and zoom."],
-    ["07_world", "World", "Thirteen scenes, a moving sun and every lighting, fog and effect control."],
-    ["08_game", "Game", "Settings for the game you are in. Rivals, Blade Ball, Arsenal and more each get their own card."],
-    ["09_hotkeys", "Hotkeys", "Bind any key to any feature, see clashes at a glance, and move every on-screen panel."],
-    ["10_tools", "Tools", "FPS unlocker, anti-AFK, voice chat, btools and the developer tools."],
-    ["11_settings", "Settings", "Accent colour, named configs, performance and privacy."],
-    ["12_about", "About", "The four keys to know and where to start."]
+    ["02_esp", "ESP", "Boxes, skeletons, labels, radar and objects, in six tabs from Players to Preview."],
+    ["03_chams", "Chams", "Outline, Boxes, Native and Mesh, with their colours and wall settings."],
+    ["04_aim", "Aim", "Assist, camera, silent, mouse and magic bullet, with shared targeting rules."],
+    ["05_movement", "Movement", "Walk, jump, fly, teleport, vehicles and tricks."],
+    ["06_player", "Player", "Animations with a preview on your avatar, character options and hitboxes."],
+    ["07_camera", "Camera", "Crosshair, scope line, FOV changer, free camera and zoom."],
+    ["08_world", "World", "Scenes, a moving sun and every lighting, fog and effect control."],
+    ["09_game", "Game", "Settings for the game you are in, one card for each game."],
+    ["10_luavm", "LuaVM", "Nexus Hub, script search, your scripts, the editor and the scores."],
+    ["11_hotkeys", "Hotkeys", "Any key to any feature, and a layout map for every panel."],
+    ["12_tools", "Tools", "FPS unlocker, anti-AFK, voice chat, btools and the developer tools."],
+    ["13_settings", "Settings", "Accent colour, named configs, performance and privacy."],
+    ["14_about", "About", "The keys to know and where to start."]
   ];
   var tour = document.querySelector("[data-tour]");
   var list = tour.querySelector(".list"), pimg = tour.querySelector(".page img");
   var pname = tour.querySelector("figcaption strong"), pnote = tour.querySelector("figcaption span");
   var tabs = [];
   function pickPage(i, focus) {
-    var p = PAGES[i], url = "v7/menu/" + p[0] + ".jpg";
+    var p = PAGES[i], url = "v8/menu/" + p[0] + ".jpg";
     tabs.forEach(function (t, j) { t.setAttribute("aria-selected", i === j ? "true" : "false"); t.tabIndex = i === j ? 0 : -1; });
     pname.textContent = p[1]; pnote.textContent = p[2]; pimg.alt = "The " + p[1] + " page of the Nexus menu";
     if (pimg.getAttribute("src") !== url) {
